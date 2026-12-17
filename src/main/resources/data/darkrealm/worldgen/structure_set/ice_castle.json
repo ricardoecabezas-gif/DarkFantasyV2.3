@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "darkrealm:ice_castle",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 52,
+  "separation": 20,
+  "salt": 9001900
+ }
+}

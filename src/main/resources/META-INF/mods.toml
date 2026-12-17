@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="darkrealm"
+version="${mod_version}"
+displayName="Dark Realm - Reinos Oscuros"
+description='''
+Dark fantasy medieval: castillos y fortalezas, reyes, reinas y princesas con rutinas y memoria,
+caballeros reales y oscuros, Mago Errante con encargos, el Rey Helado en su castillo de hielo en ruinas,
+zombis congelados, magos esqueleto que invaden reinos y aldeas, y lunas de sangre con un dragón carmesí en el cielo.
+'''
+
+[[dependencies.darkrealm]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.darkrealm]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

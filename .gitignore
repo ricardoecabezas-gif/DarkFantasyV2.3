@@ -1,0 +1,18 @@
+# Gradle / IDE
+.gradle/
+build/
+out/
+run/
+run-data/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+eclipse/
+.classpath
+.project
+.settings/
+bin/
+# Mantener el wrapper de Gradle (¡necesario para GitHub Actions!)
+!gradle/wrapper/gradle-wrapper.jar
